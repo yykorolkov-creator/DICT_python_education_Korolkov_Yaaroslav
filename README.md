@@ -1,1 +1,1 @@
-# DICT Python Education
+Korolkov-Yaroslav519
